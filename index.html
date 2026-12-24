@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QShield ⚛️ مختبر آلاء للحوسبة الكمّية</title>
+<style>
+:root{--paper:#f3efe6;--ink:#191914;--green:#14532d;--sand:#c9a86a;--red:#9b2226;--mut:#5c594f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",Tahoma,serif;line-height:1.85;
+background-image:repeating-linear-gradient(0deg,transparent,transparent 31px,rgba(25,25,20,.045) 32px)}
+.wrap{max-width:960px;margin:auto;padding:34px 20px 64px}
+.hero{text-align:right;padding:18px 4px 6px;border-bottom:3px double var(--ink);position:relative}
+.badge{display:inline-block;border:1.5px solid var(--ink);padding:1px 12px;font-family:ui-monospace,Menlo,monospace;font-size:13px;background:#fff8}
+h1{font-size:clamp(44px,8vw,76px);margin:10px 0 0;line-height:1.05;font-weight:900;letter-spacing:-1px}
+h1 span{color:var(--green);text-decoration:underline;text-decoration-color:var(--sand);text-decoration-thickness:6px;text-underline-offset:8px}
+.sub{color:#33312a;font-size:18px;max-width:760px}
+.stamp{position:absolute;left:6px;top:34px;transform:rotate(-8deg);border:2.5px solid var(--red);color:var(--red);
+padding:4px 14px;font-weight:900;border-radius:4px;background:rgba(243,239,230,.85);font-size:15px}
+.story{background:#fffdf6;border:1.5px solid var(--ink);box-shadow:6px 6px 0 var(--sand);padding:20px 22px;margin:28px 0;font-size:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(max-width:760px){.grid{grid-template-columns:1fr}.stamp{position:static;display:inline-block;margin-top:10px}}
+.card{background:#fffdf6;border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(20,83,45,.25);padding:22px}
+.card:nth-child(2){box-shadow:6px 6px 0 rgba(155,34,38,.22);transform:rotate(.3deg)}
+h2{margin:0 0 6px;font-size:24px}.mut{color:var(--mut)}
+button{background:var(--ink);color:var(--paper);border:1.5px solid var(--ink);padding:11px 20px;font-size:16px;font-weight:700;cursor:pointer;margin:6px 0;font-family:inherit;box-shadow:3px 3px 0 var(--sand)}
+button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sand)}
+input[type=range]{width:100%;accent-color:var(--green)}
+.bars{display:flex;align-items:flex-end;gap:2px;height:130px;margin:16px 0 6px;direction:ltr;border-bottom:2px solid var(--ink)}
+.bar{flex:1;background:#d8d2c2;min-height:2px;transition:height .45s}.bar.target{background:var(--green)}
+.stat{display:flex;justify-content:space-between;border-top:1px dashed #99937f;padding:7px 0}
+.big{font-size:30px;font-weight:900;color:var(--green);font-family:ui-monospace,Menlo,monospace}
+.photons{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;direction:ltr}
+.ph{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1.5px solid var(--ink);font-size:15px}
+.ph.match{border-color:var(--green);background:#e7f0e4}.ph.err{background:#f6e3e0;border-color:var(--red)}
+.verdict{font-size:19px;font-weight:900;padding:12px;text-align:center;margin-top:12px;border:2px solid var(--ink)}
+.ok{background:#e7f0e4;color:var(--green)}.no{background:#f6e3e0;color:var(--red)}
+footer{text-align:center;color:var(--mut);margin-top:38px;border-top:1px solid #99937f;padding-top:16px;font-size:14px}
+.cta{background:var(--green)}
+code{direction:ltr;display:inline-block;background:#ece7d8;border:1px solid #99937f;padding:1px 8px;font-family:ui-monospace,Menlo,monospace;color:var(--green)}
+a{color:var(--green);font-weight:700}
+.note{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body><div class="wrap">
+<div class="hero">
+<div class="badge">دفتر مهندسة — المدينة المنورة</div><div class="stamp">Stage 2؟ ما وقّفني</div>
+<h1><span>QShield</span></h1>
+<p class="sub">أنا آلاء. هذا مختبري الصغير للحوسبة الكمّية: بحث Grover وتشفير BB84 وحوكمة تشفير ما بعد الكم. كتبته وجرّبته بنفسي، ويشتغل قدامك في المتصفح.</p>
+</div>
+<div class="story">أكملت <b>Stage 1</b> في تخصص الذكاء الاصطناعي بأكاديمية كاوست، وما اختاروني لـ Stage 2. فبدل ما أنتظر مقعدًا… بنيت مختبرًا كمّيًا بنفسي. جرّبه، وإذا ودّك تعرف كيف سويته — تواصل معي وأعلّمك خطوة بخطوة.<br><br>QShield جزء من شغلي في منظومة <b>Sovereign</b> حقتي: <a href="https://github.com/Alaaaa88/sovereign-sentinel-ai" style="color:var(--acc2)">Sovereign Sentinel AI</a> لتحليل أمن الكود، و<a href="https://github.com/Alaaaa88/SovereignVault_Titan.cpp" style="color:var(--acc2)">SovereignVault-Titan</a> لتشفير ما بعد الكم بـC++ وAVX-512. Grover يوريك ليش الكمّ يهدّد الافتراضات الكلاسيكية، وBB84 يوريك كيف الفيزياء تحمي المفتاح، وTitan يبني الدفاع.</div>
+
+<div class="grid">
+<section class="card">
+<h2>١) بحث Grover — وين الرقم المخفي؟</h2>
+<p class="mut">نخفي رقمًا بين الاحتمالات. الحاسوب الكلاسيكي يجرّب واحدًا واحدًا، أما الكمّي فيضخّم احتمال الصحيح بالتداخل حتى يقفز أمامك.</p>
+<label>عدد الكيوبتات: <b id="nq">6</b> (<span id="nprob">64</span> احتمالًا)</label>
+<input type="range" id="qubits" min="3" max="8" value="6">
+<button id="runGrover">شغّل البحث</button>
+<div class="bars" id="bars"></div>
+<div class="stat"><span>احتمال العثور على الهدف</span><span class="big" id="gprob">—</span></div>
+<div class="stat"><span>خطوات كمّية</span><b id="gsteps">—</b></div>
+<div class="stat"><span>خطوات كلاسيكية بالمتوسط</span><b id="csteps">—</b></div>
+<p class="mut" id="gmsg">اضغط الزر وشوف العمود المضيء وهو يكبر كل دورة.</p>
+</section>
+
+<section class="card">
+<h2>٢) تشفير BB84 — هل فيه أحد يتنصّت؟</h2>
+<p class="mut">آلاء ترسل مفتاحًا بفوتونات، وبوب يقيسها. فعّل المتنصّتة Eve وشوف كيف يفضحها الفيزياء نفسها بنسبة خطأ QBER.</p>
+<label><input type="checkbox" id="eve"> فعّل المتنصّتة Eve</label><br>
+<button id="runBB84">أرسل ٤٠ فوتونًا</button>
+<div class="photons" id="photons"></div>
+<div class="stat"><span>طول المفتاح بعد الغربلة</span><b id="klen">—</b></div>
+<div class="stat"><span>نسبة الخطأ QBER</span><b id="qber">—</b></div>
+<div class="verdict ok" id="verdict" style="display:none"></div>
+<p class="mut">القاعدة الذهبية: إذا تجاوز QBER حد 11٪ فهناك متنصّت — يُرمى المفتاح فورًا.</p>
+</section>
+</div>
+
+<div class="story" style="text-align:center">
+<h2>تبغى تسوي مثله؟</h2>
+<p>المشروع كامل ببايثون صافي بدون مكتبات: <code>python3 qshield.py</code><br>تواصل مع آلاء واطلب شرح الكود — من التراكب والتداخل إلى كشف التنصّت.</p>
+<button class="cta" id="copyPost">انسخ نص المشاركة</button>
+<p class="mut" id="copied"></p>
+</div>
+<footer>QShield © Alaa Ahmed Aljohani — Python · Cybersecurity · AI · Quantum<br>GitHub: <a href="https://github.com/Alaaaa88" style="color:var(--acc2)">@Alaaaa88</a> · LinkedIn: Alaa Aljohani<br>محاكاة تعليمية دقيقة على حاسوب كلاسيكي، وليست حاسوبًا كمّيًا فعليًا.</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+$('qubits').oninput=e=>{$('nq').textContent=e.target.value;$('nprob').textContent=2**e.target.value};
+$('runGrover').onclick=async()=>{
+ const n=+$('qubits').value,N=2**n,target=Math.floor(Math.random()*N);
+ let amp=Array(N).fill(1/Math.sqrt(N));
+ const bars=$('bars');bars.innerHTML='';
+ const els=amp.map((a,i)=>{const d=document.createElement('div');d.className='bar'+(i===target?' target':'');bars.appendChild(d);return d});
+ const draw=()=>els.forEach((d,i)=>d.style.height=Math.max(2,amp[i]**2*100*3)+'%');
+ const optimal=Math.max(1,Math.round(Math.PI/4*Math.sqrt(N)));
+ draw();$('gmsg').textContent='الهدف مخفي… نبدأ التراكب: كل الاحتمالات متساوية.';
+ await new Promise(r=>setTimeout(r,600));
+ for(let s=1;s<=optimal;s++){
+   amp[target]*=-1;const mean=amp.reduce((a,b)=>a+b,0)/N;amp=amp.map(a=>2*mean-a);draw();
+   $('gprob').textContent=(amp[target]**2*100).toFixed(1)+'٪';
+   $('gmsg').textContent=`الدورة ${s} من ${optimal}: التداخل يضخّم الهدف ويُلغي الباقي…`;
+   await new Promise(r=>setTimeout(r,420));
+ }
+ $('gsteps').textContent=optimal;$('csteps').textContent=Math.round(N/2);
+ $('gmsg').innerHTML=`🎯 لقيناه! الرقم المخفي كان <b>${target}</b> — بـ${optimal} خطوة كمّية بدل ~${Math.round(N/2)} كلاسيكية.`;
+};
+$('runBB84').onclick=()=>{
+ const eve=$('eve').checked,box=$('photons');box.innerHTML='';
+ let key=0,err=0;const R=()=>Math.random()<.5?0:1,B=()=>Math.random()<.5?'Z':'X';
+ for(let i=0;i<40;i++){
+   const bit=R(),aB=B();let sBit=bit,sB=aB;
+   if(eve){const eB=B();if(eB!==sB)sBit=R();sB=eB}
+   const bB=B(),meas=bB===sB?sBit:R(),match=aB===bB,isErr=match&&meas!==bit;
+   if(match){key++;if(isErr)err++}
+   const d=document.createElement('div');d.className='ph'+(match?' match':'')+(isErr?' err':'');
+   d.textContent=aB==='Z'?(bit?'↕':'↔'):(bit?'⤢':'⤡');d.title=match?(isErr?'خطأ! أثر متنصّت':'مطابق — يدخل المفتاح'):'قاعدة مختلفة — يُستبعد';
+   box.appendChild(d);
+ }
+ const q=key?err/key:0;$('klen').textContent=key+' بت';$('qber').textContent=(q*100).toFixed(1)+'٪';
+ const v=$('verdict');v.style.display='block';
+ if(q<0.11){v.className='verdict ok';v.textContent='🔒 القناة آمنة — المفتاح صالح للتشفير'}
+ else{v.className='verdict no';v.textContent='🚨 انكشفت Eve! QBER عالٍ — ارموا المفتاح'}
+};
+$('copyPost').onclick=async()=>{
+ const t='ما قبلوني في Stage 2 بأكاديمية كاوست… فبنيت QShield ⚛️ مختبر حوسبة كمّية تفاعلي: بحث Grover وتشفير BB84 يكشف المتنصّتين بالفيزياء. جرّبه، وتواصل معي إذا تبغى أعلّمك كيف سويته خطوة بخطوة. #QuantumComputing #CyberSecurity #KAUST';
+ try{await navigator.clipboard.writeText(t);$('copied').textContent='تم النسخ ✅ الصقه في لينكدإن أو X'}catch(e){$('copied').textContent=t}
+};
+</script>
+</body>
+</html>
