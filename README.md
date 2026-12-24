@@ -1,7 +1,6 @@
 # QShield ⚛️ Quantum Cybersecurity Lab
 
-**By Alaa Ahmed Aljohani** — built after completing Stage 1 of the KAUST Academy
-Artificial Intelligence Specialization 2026–2027 and not being selected for Stage 2.
+**By Alaa Ahmed Aljohani** — Application Security & Post-Quantum Governance engineer from Medina, Saudi Arabia.
 Instead of waiting for a seat, I built a quantum lab.
 
 ## Run it
