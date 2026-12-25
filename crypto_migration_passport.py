@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """جواز هجرة التشفير الحي من آلاء أحمد الجهني
-يحول نتيجة فحص الحوكمة إلى جواز قابل للتدقيق يوضح حالة التشفير وموعد الهجرة والمسؤول والدليل وبصمة آلاء
+يحول نتيجة فحص الحوكمة إلى جواز قابل للتدقيق يوضح حالة التشفير وموعد الهجرة والمسؤول والدليل 
 """
 import argparse, hashlib, json, os, sys
 from datetime import date, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sovereign_governance import scan, assess, ALAA_FINGERPRINT, AUTHOR
+from sovereign_governance import scan, assess, AUTHOR
 
 DEADLINES = {"critical": 30, "high": 90, "medium": 180, "governance": 90, "ok": 365, "pqc": 365}
 OWNERS = {"critical": "قائد أمن التطبيقات", "high": "قائد أمن التطبيقات", "medium": "قائد المنصة", "governance": "مسؤول حوكمة البيانات", "ok": "قائد المنصة", "pqc": "قائد أمن التطبيقات"}
@@ -32,7 +32,6 @@ def build_passport(root, shelf_life_years=10, migration_years=2, quantum_years=1
     passport = {
         "passport": "Crypto Migration Passport",
         "author": AUTHOR,
-        "alaa_fingerprint": ALAA_FINGERPRINT,
         "issued_at": today.isoformat(),
         "scanned_path": os.path.abspath(root),
         "files_scanned": files,
@@ -64,7 +63,6 @@ def main():
     with open(args.out, "w", encoding="utf-8") as handle:
         json.dump(passport, handle, ensure_ascii=False, indent=2)
     print(f'Passport issued score {passport["score"]} items {len(passport["items"])} file {args.out}')
-    print(f'Fingerprint {ALAA_FINGERPRINT}')
     return 2 if passport["mosca"]["too_late"] else 0
 
 if __name__ == "__main__":
