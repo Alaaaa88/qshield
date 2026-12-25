@@ -34,6 +34,13 @@ themes), an Arabic RTL board report, and a CI policy gate (exit 2 on critical
 findings). QShield itself passes its own gate at 100/100. See
 `docs/إطار-حوكمة-السيادة-الكمية.md`.
 
+
+## Crypto Migration Passport
+```bash
+python3 crypto_migration_passport.py . --out crypto-migration-passport.json
+```
+A living passport for post quantum migration with inventory and risk and replacement and owner and deadline and code evidence and Mosca margin and audit hash
+
 ## What's inside
 1. **Grover search** — exact statevector simulation. Finds a hidden value among
    256 possibilities in ~13 quantum iterations (98.6% success) vs ~128 classical
