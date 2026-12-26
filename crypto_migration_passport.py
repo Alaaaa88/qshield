@@ -33,11 +33,11 @@ def build_passport(root, shelf_life_years=10, migration_years=2, quantum_years=1
         "passport": "Crypto Migration Passport",
         "author": AUTHOR,
         "issued_at": today.isoformat(),
-        "scanned_path": os.path.abspath(root),
+        "scanned_path": os.path.basename(os.path.abspath(root)) or ".",
         "files_scanned": files,
         "score": result.get("score"),
         "grade": result.get("grade"),
-        "hndl_exposed": result.get("hndl"),
+        "hndl_exposed": result.get("hndl_exposure"),
         "mosca": {
             "data_shelf_life_years": shelf_life_years,
             "migration_years": migration_years,
